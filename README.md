@@ -14,7 +14,7 @@ RTK(Real Time Kinematic)又称载波相位差分，RTK测量系统是GPS测量�
 - 5、RTK灯：移动端未进入RTK模式，灯不亮;进入RTK Float（浮点解）模式，蓝灯闪烁;进入RTK Fixed（固定解）模式，蓝灯常亮。基准站端不管任何状态都不亮。
 
 
-##GPS数据转换odom坐标系
+## GPS数据转换odom坐标系
 - 利用坐标转换公式将WGS84全球坐标系转换为笛卡尔坐标系中的地理直角坐标系 (ENU 坐标系)
 - 把第一帧 GPS 当作 (0,0,0) 原点，后面的 GPS 都换算成相对这个原点的位移
 - odom数据： IMU 填 姿态 orientation，用 IMU 填 角速度 angular velocity，如果有上一帧 GPS 位置，就用当前和上一帧位置差分来估计线速度 ，gps数据提供绝对位置
